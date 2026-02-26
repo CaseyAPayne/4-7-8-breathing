@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4-7-8 Breathing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-screen" class="screen">
+        <h1>4-7-8 Breathing</h1>
+        <p class="subtitle">A natural tranquilizer for the nervous system.</p>
+        
+        <button class="btn btn-primary" onclick="startBreathing()">Start Session</button>
+        <button class="btn btn-secondary" onclick="toggleInstructions()">How to do it</button>
+
+        <div id="instructions-panel" class="hidden">
+            <ol>
+                <li>Empty your lungs completely.</li>
+                <li>Breathe in quietly through the nose for <strong>4 seconds</strong>.</li>
+                <li>Hold your breath for <strong>7 seconds</strong>.</li>
+                <li>Exhale completely through the mouth (making a "whoosh" sound) for <strong>8 seconds</strong>.</li>
+            </ol>
+            <p>Repeat for 4 full cycles.</p>
+            <a href="https://health.clevelandclinic.org/4-7-8-breathing" target="_blank" class="learn-more">Learn more about the science</a>
+        </div>
+    </div>
+
+    <div id="breathing-screen" class="screen hidden">
+        <div class="container">
+            <div class="circle" id="circle"></div>
+            <h1 id="instruction">Ready...</h1>
+        </div>
+        <button class="btn-stop" onclick="stopBreathing()">End Session</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
